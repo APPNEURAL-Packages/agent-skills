@@ -1,6 +1,6 @@
 # @appneural/agent-skills
 
-Skill registry and implementations for AppNeural agents.
+Skill registry and implementations for APPNEURAL agents.
 
 ## Features
 - Bug fixing, code generation, planning, research, summarization, and more
