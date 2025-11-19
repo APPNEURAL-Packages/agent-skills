@@ -9,7 +9,7 @@
     "dev": "tsc -w -p tsconfig.json"
   },
   "dependencies": {
-    "@appneural/agent-core": "workspace:*"
+    "@appneural/agent-core": "^0.1.1"
   },
   "publishConfig": {
     "access": "public"
